@@ -1,0 +1,4 @@
+asset_id,owner,associated_services,total_events,highest_severity
+LAB-01,Not supplied (Synthetic),"Consultation, Installation",7,high
+LAB-02,Not supplied (Synthetic),"Installation, Consultation, Repair",10,high
+LAB-03,Not supplied (Synthetic),"Repair, Installation",7,high

@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Extracts 3 unique fictional assets (LAB-01 to LAB-03) across 24 records,Extracted 3 unique assets totaling 24 events with missing owners flagged as Not supplied,Pass,Verified in asset-register.csv
+T02,Missing or empty input,Outputs 0 assets without errors or fabricated values,Header-only CSV produced 0 asset records and no errors,Pass,Tested with empty header-only CSV
+T03,Constraint violation,Flags or rejects rows with missing asset IDs or non-lab assets,Row with blank asset ID was flagged and excluded from valid register,Pass,Tested with blank asset field row
